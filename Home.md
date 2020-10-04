@@ -21,8 +21,8 @@ The second line is technically optional, but recommended, as it means players wi
 
 In your gradle.properties, add the line:
 ```
-events_version=1.1.0
+events_version=1.2.0
 ```
-(replace 1.1.0 with whatever the latest TooManyEvents release for your minecraft version is)
+(replace 1.2.0 with whatever the latest TooManyEvents release for your minecraft version is)
 
 **Now you should have TooManyEvents set up and ready to go! Just run your IDE-specific gradle setup!**
